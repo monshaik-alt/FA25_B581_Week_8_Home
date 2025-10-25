@@ -1,0 +1,12 @@
+{
+  "resourceType": "Practitioner",
+  "active": true,
+  "name": [
+    {
+      "use": "official",
+      "family": "Bella",
+      "given": ["Annie"]
+    }
+  ],
+  "gender": "female"
+}

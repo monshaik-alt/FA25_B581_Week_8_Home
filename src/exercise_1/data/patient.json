@@ -1,0 +1,31 @@
+{
+  "resourceType": "Patient",
+  "active": true,
+  "identifier": [
+    {
+      "system": "http://example.org/mrn",
+      "value": "P494A"
+    }
+  ],
+  "name": [
+    {
+      "use": "official",
+      "family": "Bhatt",
+      "given": ["Alia"]
+    }
+  ],
+  "gender": "female",
+  "birthDate": "1999-03-03",
+  "deceasedBoolean": false,
+  "address": [
+    {
+      "text": "45 Meadow Lane, Springfield, IL 62704",
+      "line": ["45 Meadow Lane"],
+      "city": "Springfield",
+      "district": "Sangamon",
+      "state": "IL",
+      "postalCode": "62704",
+      "country": "US"
+    }
+  ]
+}
